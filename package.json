@@ -1,0 +1,10 @@
+{
+  "name": "buggy-shop",
+  "version": "1.0.0",
+  "description": "Small e-commerce helpers with deliberately planted bugs - a VeriCode demo target",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
